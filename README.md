@@ -1,0 +1,2 @@
+# amfigames
+Oyun paltformu
